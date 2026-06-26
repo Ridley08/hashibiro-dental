@@ -1,0 +1,9 @@
+# Claude Code / preview
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+*.swp
