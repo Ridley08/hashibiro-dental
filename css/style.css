@@ -64,6 +64,12 @@ ul{ list-style:none; }
   color:#fff;
   overflow:hidden;
 }
+.ph[src]{
+  display:block;
+  object-fit:cover;
+  object-position:center;
+  font-size:0;
+}
 .photo-note{
   position:absolute; bottom:8px; left:50%; transform:translateX(-50%);
   font-family:var(--serif-jp);
@@ -210,6 +216,9 @@ ul{ list-style:none; }
   background:
     radial-gradient(ellipse at 65% 30%, #57493a 0%, #372e26 45%, #17130f 100%);
   color:rgba(255,255,255,.35);
+  width:100%; height:100%;
+  object-fit:cover;
+  object-position:center;
 }
 .hero-photo .photo-note{ font-size:.72rem; bottom:160px; }
 .hero-veil{
